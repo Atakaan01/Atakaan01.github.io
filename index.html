@@ -1,12 +1,212 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html class="light" lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Benim Web Sayfam</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Restoran Adı - Ana Sayfa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                colors: {
+                    "primary": "#ec6d13",
+                    "background-light": "#f8f7f6",
+                    "background-dark": "#221810",
+                },
+                fontFamily: {
+                    "display": ["Epilogue", "sans-serif"]
+                },
+                borderRadius: {
+                    "DEFAULT": "0.5rem",
+                    "lg": "1rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+                },
+            },
+        },
+    }
+</script>
+<style>
+    .material-symbols-outlined {
+        font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+    }
+</style>
 </head>
-<body>
-    <h1>Merhaba Dünya!</h1>
-    <p>Bu benim ilk GitHub Pages sitem.</p>
-</body>
-</html>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181411] dark:text-background-light">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f4f2f0] dark:border-b-background-dark/20 px-4 md:px-10 py-3">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#181411] dark:text-background-light text-lg font-bold leading-tight tracking-[-0.015em]">Ardıçlar Restorant</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-[#181411] dark:text-background-light text-sm font-medium leading-normal" href="hakkimizda.html">Hakkımızda</a>
+<a class="text-[#181411] dark:text-background-light text-sm font-medium leading-normal" href="menu.html">Menü</a>
+<a class="text-[#181411] dark:text-background-light text-sm font-medium leading-normal" href="ekip.html">Ekip</a>
+<a class="text-[#181411] dark:text-background-light text-sm font-medium leading-normal" href="iletisim.html">İletişim</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<a href="iletisim.html" class="truncate">Rezervasyon Yap</a>
+</button>
+</div>
+<button class="md:hidden flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main class="flex-1">
+<div class="@container py-5">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4" data-alt="A luxurious and modern restaurant interior with warm lighting." style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-13VrgjJwnffP6HDoOrORuT1Oku8XdU5byWLQdzmPIBmlyefrrJxXaVla3WiomA12Xn6UAXoUW5DFVSu6dm1ycmnWmfPt3LCI3n16zuGeOhqwLlWNM5MP89fj8ZOoNXFQ8qSk1sPScX5l18QSkgURKrM8tXL0quihcN70UH0rAJv-WcDzNmS5PR9I15eT26IA6je7OkiOUQJO04bAZrnsE-Q9nEOVG2XugvG_FhcWLN5Qa-rlF-PimxNHIzMKik6RPYLJNH-kV6Fb");'>
+<div class="flex flex-col gap-2 text-center">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+Ardıçlar Restorant'a Hoş Geldiniz
+</h1>
+<h2 class="text-white text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">
+Lezzetin ve Keyfin Buluşma Noktası
+</h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<a href="menu.html" class="truncate">Menüyü Keşfet</a>
+</button>
+</div>
+</div>
+</div>
+<section class="py-5">
+<h2 class="text-[#181411] dark:text-background-light text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Hikayemiz</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center px-4">
+<div>
+<p class="text-[#181411] dark:text-background-light/80 text-base font-normal leading-normal pb-3 pt-1">
+Restoranımızın kuruluş hikayesi, bir tutkunun ve lezzet arayışının birleşimiyle başladı. Misyonumuz, en taze malzemelerle hazırlanan, geleneksel tariflere modern dokunuşlar katan unutulmaz yemekler sunmaktır. Vizyonumuz ise misafirlerimize sadece bir yemek değil, aynı zamanda sıcak ve samimi bir atmosferde keyifli bir deneyim yaşatmaktır.
+</p>
+</div>
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-video rounded-lg" data-alt="Exterior view of the restaurant with cozy outdoor seating." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAinmhlfj9hjGWj8Vj9DbtNmf312bejO8bZ3HhA5b2HYEXIbd-wB-Ilw7vP1FTTh7mwqZM-U_ciVjKWpk3mLto_fafI8gS-uza-wJwuK57k286S9IXPjaRMt5o9fFuGKIpDa2ZGJmeWCSj3MttjqT7kITfl2W90jUK7k2Fasg61g6ZIPd2OBcsiX5nwI2UntnZG_z1c2IKMklSmiqTzqa1ZcktKMi9Cuf5sqm8ctsUdjy_moCScsVp8bBES3OxUg_agrZzdi3XohJGD");'></div>
+</div>
+</section>
+<section class="py-5">
+<h2 class="text-[#181411] dark:text-background-light text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Ekibimizle Tanışın</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-4">
+<div class="flex flex-col items-center text-center">
+<div class="w-48 h-48 rounded-full overflow-hidden mb-4">
+<img alt="Portrait of the head chef" class="w-full h-full object-cover" src="https://pbs.twimg.com/profile_images/1299307665269510144/s8010tiZ_400x400.jpg"/>
+</div>
+<h3 class="text-lg font-bold text-[#181411] dark:text-background-light">Somer Şef</h3>
+<p class="text-sm text-primary">Baş Aşçı</p>
+<p class="text-sm text-[#181411]/70 dark:text-background-light/70 mt-2">Mutfaktaki sihirbazımız, lezzetin arkasındaki isim.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-48 h-48 rounded-full overflow-hidden mb-4">
+<img alt="Portrait of the restaurant manager" class="w-full h-full object-cover" src="https://yt3.googleusercontent.com/Q8K9qT23f3ZLWv_hNLcGiz-_Np4a28Nj4zVzzups_8QsIHpRbCuV2ZxokWmJ4aR1m8P3mWVNVg=s900-c-k-c0x00ffffff-no-rj"/>
+</div>
+<h3 class="text-lg font-bold text-[#181411] dark:text-background-light">Barış Can</h3>
+<p class="text-sm text-primary">Restoran Müdürü</p>
+<p class="text-sm text-[#181411]/70 dark:text-background-light/70 mt-2">Misafirperverliğimizin ve kalitemizin garantisi.</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-48 h-48 rounded-full overflow-hidden mb-4">
+<img alt="Portrait of a friendly waiter" class="w-full h-full object-cover" src="https://pbs.twimg.com/profile_images/1396111441338507264/mQVTG9kb_400x400.jpg"/>
+</div>
+<h3 class="text-lg font-bold text-[#181411] dark:text-background-light">Tuna Akşen</h3>
+<p class="text-sm text-primary">Servis Ekibi</p>
+<p class="text-sm text-[#181411]/70 dark:text-background-light/70 mt-2">Güleryüzü ve enerjisiyle sizlere hizmet vermekten mutluluk duyar.</p>
+</div>
+</div>
+</section>
+<section class="py-5">
+<h2 class="text-[#181411] dark:text-background-light text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Lezzet Galerimiz</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-2 px-4">
+<div class="w-full h-64 bg-center bg-no-repeat bg-cover rounded-lg" data-alt="A delicious looking steak dish." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA9iDDeL5WPE8QDQfAc5i03OpUJlHEaVjdnvDPA-ci_BM9I-fhwqkGPCfhFbIG9GADjG7OOgzsn2MD6qakSgpO8B8OtFwQS48yoacimNoA3JPhmIzPB5xEszmCeFlD-xejHNC-VVhz1g23KqCzvWvilx0YMDje4rKuiAqzaPfGInoP5GMhnvROHFd8XDjeNDC4Wy8qm9h-G1EN_NN39RHtAdmbs6nHcMVxEKuOSFMFYPe3YYmftW1jDHJ418V_MHVvkyZdqUCP7HoNJ");'></div>
+<div class="w-full h-64 bg-center bg-no-repeat bg-cover rounded-lg" data-alt="A colorful pasta dish with fresh ingredients." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVTlgHGrFxKjNE_10px_fGscJDtgpmQ-SRQ90VhlVTBwbH0RJcR2SWR2XYMfUBY2zMnK8NH9c1oiTrpvMuv1Kg77MPAQ9pX88JxoQFqHS6mBkaVVxk6bxTFBggnrc0OAxOMp7ZWd7xB_Gi2MnJJwmTy6p7yV1Um1mMYxxSsIdj9xDY2i8jGaLmiiLC1yycSazzAcBj2TpYdzqZ4lV5zVmRwHzuJEURlKuQLDLdC-vHcKwIbhQfKGfw3k-tgyjOyHZ9v72B-dh8nlah");'></div>
+<div class="w-full h-64 bg-center bg-no-repeat bg-cover rounded-lg" data-alt="A beautifully presented dessert." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8-ycQeZjK_3PqkNBy84GvWrzN5zbeXoZxHGzo2L5Q-pm1q8M3_8BkcztcKshwfsY0C1mWeQwlBb1BULjQLxssjtSCWAxcUw09FNYtfiS1t2vM47DvTX4de2Swn2jpHpbKhzoQygKV0xlJYmsQcp89i31Hol2nsT-IvAu1th2oE9OoqBy4eDCyepu5K_hRPSbth4fYeuE2HFaUX0cmGFnl3tm57137mlzxLTwdczGVJZu2aVc02g_wbeU3aOc1EsXpiGQhfSkAr2ei");'></div>
+<div class="w-full h-64 bg-center bg-no-repeat bg-cover rounded-lg" data-alt="A cozy corner of the restaurant interior." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB4rwxKBMt_p3L7B_3RyAcAtMWMoAefxnwKDwYTfTp55gWwWq3b2qNv0VWsF_GAj7Rwib8cnFGxJ6RBLO206pMmONuuNiRAEgVf9NEghs9bhI0iKSyBJxZCWO11vhcWCXLntRj4a0Z13gHRjvifcmLv0eVDl9jSOMjCz7j7Z4CZBk1sWIER9z1z5C06UomygIgpKsBe0JSHQr4EoE178MjAN51Xm4MPQ1lcZTKPj_cvfkeri8m7KADIBM4nmFY5OhGdDvY9xcCZ4WOr");'></div>
+</div>
+</section>
+<section class="py-5">
+<h2 class="text-[#181411] dark:text-background-light text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Menümüzden Seçmeler</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-4">
+<div class="bg-white dark:bg-background-dark/50 rounded-lg overflow-hidden shadow-sm">
+<div class="w-full h-48 bg-cover bg-center" data-alt="A close-up of a gourmet burger." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8mUHC8cLz7QXmxNgoVbm3-BTo7m64FswoayZfkYfcjsmq8rH5l6D0sSZmV9WUlJoW-qbf0qmDWyUSdPhhG1-d_39waM6UV9FWRRtratNQog5ejYEyaWFHGkDAq8y7wypIYbTKIgmVzCYn8RtarfrfMuPk8vCCOyTxhEhUfrdHYqFaiQP_WIjF8WJVwODLmxrp3-_LPp50LF2B4Y2D69h382V-CTnCpd7Tj_EjXc8qeTuYtTEE-w8xfRv1qMNRyV4UarYAIszXbgb3")'></div>
+<div class="p-4">
+<h3 class="font-bold text-lg text-[#181411] dark:text-background-light">Gurme Burger</h3>
+<p class="text-primary font-semibold">250 TL</p>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark/50 rounded-lg overflow-hidden shadow-sm">
+<div class="w-full h-48 bg-cover bg-center" data-alt="A delicious looking salmon dish." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDPsR-Xn_um1krNwhqkbgS_pSAKE-AVcNhWqTpYLpnYV5v8pjoD4Tj5wmZBzOzLAx2SG7ASRczxbqreKmcbVCq_rRJwggLqpzicjDaKPy1xOgAioDyrHvxqOEpTls-dCGYCLS_dqocwBpTxG8FgnXk_EA7Tuhm89L7BtDafQgpO5XZbVRMxhLsNE3Baa7zztvLyNMHa8na32ae64fUbQhN2qTRJxPVbU9VmSutJdH_0ACb6D9obBQ3V_jT9rh_93fG9iWi11M5Uf8M4")'></div>
+<div class="p-4">
+<h3 class="font-bold text-lg text-[#181411] dark:text-background-light">Izgara Somon</h3>
+<p class="text-primary font-semibold">350 TL</p>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark/50 rounded-lg overflow-hidden shadow-sm">
+<div class="w-full h-48 bg-cover bg-center" data-alt="A rich chocolate lava cake." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuByWkwE68l6DD3zzOdeLf6lcUmlj_J1onoQiIz16H4xK_QQXGX-WYlaOi02KQkFBR8HjlVsChyNB3idmiei_84flRJfeiz_2-IZ_pc_bxuSOGuSjpwMUV7ZHcXqDJYSDMcQSPZTrsyHvpLK0HpF7ahW0wPRURAX-_IYXuLMg-815uov_D2KbhhZ2zSzkR8EoQEbX1rcM-6FAPMGYrj0Ewd_ONJxHqvPQRg3sjJNwQ16vmsEgH7dilmI4LQTEw_D0s14t8BD2lhQWNLo")'></div>
+<div class="p-4">
+<h3 class="font-bold text-lg text-[#181411] dark:text-background-light">Çikolatalı Sufle</h3>
+<p class="text-primary font-semibold">150 TL</p>
+</div>
+</div>
+</div>
+<div class="text-center mt-8">
+<a href="menu.html" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] mx-auto hover:bg-primary/90 transition-colors">
+<span class="truncate">Tüm Menüyü Gör</span>
+</a>
+</div>
+</section>
+<section class="py-5">
+<h2 class="text-[#181411] dark:text-background-light text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Bize Ulaşın ve Rezervasyon</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-4 items-center">
+<div>
+<h3 class="font-bold text-lg text-[#181411] dark:text-background-light mb-2">İletişim Bilgileri</h3>
+<p class="text-[#181411]/80 dark:text-background-light/80 mb-1"><span class="font-semibold">Adres:</span> Güvenpark Mahallesi, 1234. Sokak No: 5, Ankara</p>
+<p class="text-[#181411]/80 dark:text-background-light/80 mb-1"><span class="font-semibold">Telefon:</span> +90 212 123 45 67</p>
+<p class="text-[#181411]/80 dark:text-background-light/80 mb-4"><span class="font-semibold">Çalışma Saatleri:</span> Her gün 12:00 - 23:00</p>
+<h3 class="font-bold text-lg text-[#181411] dark:text-background-light mb-2 mt-6">Online Rezervasyon</h3>
+<p class="text-[#181411]/80 dark:text-background-light/80 mb-4">Aşağıdaki butona tıklayarak kolayca rezervasyon yapabilirsiniz.</p>
+<a href="iletisim.html" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Şimdi Rezervasyon Yap</span>
+</a>
+</div>
+<div class="h-80 rounded-lg overflow-hidden">
+<div class="w-full h-full bg-gray-300" data-alt="A map showing the location of the restaurant." data-location="Istanbul" style="https://lh3.googleusercontent.com/aida-public/AB6AXuCIHPLmpdXnSaVli62t1ut7kmTsHIF4HnX1hcckh3Vps8wqRkJJrcxTRrDFsYzTzY60bN2bZu9ctVnD6MH84mgfxyLD9Oc_gJyNuJ5uuzkcmM8omRdQGwEYQU2BIRnKfgWRM0yqsXl36v8-uCFlF8AM0_rCXNJ1IFys7ngbr-Y13qGIDPBu868S4FxnTQfP5nIycL7qhRxISzkEeTUMah1RmsC8-MBBuF2IwMkYNTrt8Uu8_h84-_2iC5oBiCknSHv-gxbn5axTomDx">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpVqjOytzWx-Ne74tTkvGm7kpDmp8bKWpQvjGidMhUCANAQeX4VhQ684GOgWyWWtfWt1HFSa7tRNV8wL_bNcbgIFSbL0kSzCk1HmF0pZ_RkRd4PetCeRIngS0_kWjMm_eI-vp0p2Tzm388pWVXdP49F-XMsWbQSF0NazHrj7wqUaz_MinDYc-PfNtTgZ_necyyP5uGgr4CFbblxOQk7KzAd3J9t9RQ7zFHtXv_sEM7EhYDc21TsFyTVPYNL7E_b9TD6w3W46Kf9kwM"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="mt-10 border-t border-solid border-b-[#f4f2f0] dark:border-t-background-dark/20 px-4 md:px-10 py-8">
+<div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4">
+<p class="text-sm text-[#181411]/70 dark:text-background-light/70">© 2025 Ardıçlar Restorant. Tüm hakları saklıdır.</p>
+<div class="flex gap-4">
+<a class="text-[#181411]/70 dark:text-background-light/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="text-[#181411]/70 dark:text-background-light/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg>
+</a>
+<a class="text-[#181411]/70 dark:text-background-light/70 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.012-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.024-.06-1.378-.06-3.808s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 016.345 2.525c.636-.247 1.363-.416 2.427-.465C9.792 2.013 10.146 2 12.315 2zm-1.003 3.905c-1.41.048-2.483.29-3.32.616a3.02 3.02 0 00-1.15 1.15c-.326.837-.568 1.91-.616 3.32-.048 1.442-.06 1.764-.06 3.73s.012 2.288.06 3.73c.048 1.41.29 2.483.616 3.32a3.02 3.02 0 001.15 1.15c.837.326 1.91.568 3.32.616 1.442.048 1.764.06 3.73.06s2.288-.012 3.73-.06c1.41-.048 2.483-.29 3.32-.616a3.02 3.02 0 001.15-1.15c.326-.837.568-1.91.616-3.32.048-1.442.06-1.764.06-3.73s-.012-2.288-.06-3.73c-.048-1.41-.29-2.483-.616-3.32a3.02 3.02 0 00-1.15-1.15c-.837-.326-1.91-.568-3.32-.616-1.442-.048-1.764-.06-3.73-.06s-2.288.012-3.73.06zm2.483 1.822a4.3 4.3 0 100 8.599 4.3 4.3 0 000-8.599zm-3.04 4.3a3.04 3.04 0 116.08 0 3.04 3.04 0 01-6.08 0zm6.27-5.166a.96.96 0 100 1.92.96.96 0 000-1.92z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>
