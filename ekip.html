@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html class="light" lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Restoran Ekibimiz</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                colors: {
+                    "primary": "#ec6d13",
+                    "background-light": "#f8f7f6",
+                    "background-dark": "#221810",
+                },
+                fontFamily: {
+                    "display": ["Epilogue", "sans-serif"]
+                },
+                borderRadius: {
+                    "DEFAULT": "0.5rem",
+                    "lg": "1rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+                },
+            },
+        },
+    }
+</script>
+<style>
+    .group:hover .group-hover\:scale-105 {
+        transform: scale(1.05);
+    }
+    .group:hover .group-hover\:shadow-lg {
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f4f2f0] dark:border-b-background-dark/20 px-10 py-3 fixed top-0 left-0 right-0 bg-background-light dark:bg-background-dark z-50">
+<div class="flex items-center gap-4 text-[#181411] dark:text-white">
+<div class="size-6">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Ardıçlar Restorant</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden md:flex items-center gap-9">
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="index.html">Ana Sayfa</a>
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="hakkimizda.html">Hakkımızda</a>
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="menu.html">Menü</a>
+<a class="text-sm font-bold text-primary dark:text-primary" href="ekip.html">Ekip</a>
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="iletisim.html">İletişim</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<a href="iletisim.html" class="truncate">Rezervasyon</a>
+</button>
+</div>
+</header>
+<main class="flex-1 mt-[68px]">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-10 md:py-20">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="flex flex-wrap justify-center text-center gap-3 p-4">
+<div class="flex w-full flex-col gap-3">
+<p class="text-[#181411] dark:text-background-light text-4xl font-black leading-tight tracking-[-0.033em]">Mutfaktaki ve Salondaki Sihirbazlarımız</p>
+<p class="text-[#897261] dark:text-gray-400 text-base font-normal leading-normal max-w-2xl mx-auto">
+Restoranımızın arkasındaki harika ekiple tanışın. Her biri kendi alanında uzman olan ekibimiz, size unutulmaz bir deneyim sunmak için burada.
+</p>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 p-4 mt-10">
+<div class="group flex flex-col gap-3 pb-3 transition-all duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl group-hover:shadow-lg group-hover:scale-105 transition-transform duration-300" data-alt="Baş Aşçı Somer Şef'in portre fotoğrafı." style='background-image: url("https://magazinburada.net/wp-content/uploads/2025/04/IMG_6874.webp");'></div>
+<div class="text-center">
+<p class="text-[#181411] dark:text-background-light text-lg font-bold leading-normal">Somer Şef</p>
+<p class="text-primary text-sm font-medium leading-normal">Baş Aşçı - Lezzetin Mimarı</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3 pb-3 transition-all duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl group-hover:shadow-lg group-hover:scale-105 transition-transform duration-300" data-alt="Restoran Müdürü Ayşe Kaya'nın portre fotoğrafı." style='background-image: url("https://media.licdn.com/dms/image/v2/D4E03AQHBcb6CyxeHsg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1702661973239?e=2147483647&v=beta&t=20o3FhUDSJWZ13dOgYNjRAVhJd4H6J1HgM_TFP58YT0");'></div>
+<div class="text-center">
+<p class="text-[#181411] dark:text-background-light text-lg font-bold leading-normal">Barış Can</p>
+<p class="text-primary text-sm font-medium leading-normal">Restoran Müdürü - Kusursuz Deneyim Sorumlusu</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3 pb-3 transition-all duration-300">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl group-hover:shadow-lg group-hover:scale-105 transition-transform duration-300" data-alt="Barmen Can Öztürk'ün portre fotoğrafı." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB6ZEM53YfysYjWvJhDysRuVyF_V7JpphXsnX4WQSNGomE_7W85tYhOa7G57tEvGyPQJz8E6hOGfHDGqdSCieH1IeF5DFQ4TehZ2xaluupvmN3rj57bY0P9V5hycMq2-sDTuK22I8k8fkACnIycZFDOH5Tc3-ykIUWyQyM6yPf7o9r53HeOhNLTfEjgnFpNS-FgKAtmNOL7LsLX5_AFY-TzXN0sGFI5UP0vu3kjZvWLZn-OhgQxCvSUzIvxwvzdPjL51_fgeBiFNvVm");'></div>
+<div class="text-center">
+<p class="text-[#181411] dark:text-background-light text-lg font-bold leading-normal">Can Öztürk</p>
+<p class="text-primary text-sm font-medium leading-normal">Barmen - İmza Kokteyllerimizin Yaratıcısı</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3 pb-3 transition-all duration-300 sm:col-start-auto lg:col-start-1 lg:col-end-3 lg:mx-auto">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl group-hover:shadow-lg group-hover:scale-105 transition-transform duration-300" data-alt="Salon Şefi Elif Demir'in portre fotoğrafı." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6bCx5fgQtXLmRIU7vyLUYcQOdKj-l8KpqrFxJijLkD31LbRDW7Zn7YkgJSCNr6DNKaMGGa-IEJ5sHXpA74S_prGGM1Hq0RQtKDcDcf8yz9PqrhlR4uhZE88bh3Cii7fT8cbSOsVYhiIrKdUMfTwag5E7V3l0DUU5ZsJtJAhwQcmWtT0JUkX8840Jf0cWizkJAVYgNp-1x8J4DTHP6orwCdKH20cEwZJmIeoOI-GvXpcV9tRDVN6QpVmfFU3cI8LLxkWVJhPPms8ue");'></div>
+<div class="text-center">
+<p class="text-[#181411] dark:text-background-light text-lg font-bold leading-normal">Elif Demir</p>
+<p class="text-primary text-sm font-medium leading-normal">Salon Şefi - Misafirperverliğimizin Yüzü</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3 pb-3 transition-all duration-300 sm:col-start-auto lg:col-start-auto">
+<div class="w-full bg-center bg-no-repeat aspect-[3/4] bg-cover rounded-xl group-hover:shadow-lg group-hover:scale-105 transition-transform duration-300" data-alt="Pasta Şefi Murat Şahin'in portre fotoğrafı." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAP5m5oBn2bVg6UySvlUB4Cl17eNEZdlTbqSSU779NZhGZ4Z0_xHYr4urSzb51yqz0qVPjfhjG2PG7M2YWuTTrRsPQVfQwsdJ6yvH3dWYthzz6XDWbyAUaEq4SgnuS0TCF6CBSO90t_ztFlon4Yt7OY7gffy5Sy-vrk2P7rxxQkmQ4yd9BzJd91zFB9xzCNaXl67_g8fNFOBGnbWTX3O1Pet8tuzJNeWnZggwihsqW0B8IaOU_HhVjc0O7j0leU5owER9O1vrt23xsM");'></div>
+<div class="text-center">
+<p class="text-[#181411] dark:text-background-light text-lg font-bold leading-normal">Merve Şahin</p>
+<p class="text-primary text-sm font-medium leading-normal">Pasta Şefi - Tatlı Anların Ustası</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<footer class="mt-20 border-t border-gray-200 dark:border-gray-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-6">
+<p class="text-sm text-gray-500 dark:text-gray-400">© 2025 Ardıçlar Restorant. Tüm hakları saklıdır.</p>
+<div class="flex gap-4">
+<a class="text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg>
+</a>
+<a class="text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-primary transition-colors" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.323 10.395c.313-.18.53-.52.53-.895 0-.55-.42-1-1-1h-1.397c-.24 0-.46.08-.64.23l-1.99 1.58c-.14.11-.33.11-.47 0l-1.99-1.58c-.18-.15-.4-.23-.64-.23H6.31c-.58 0-1 .45-1 1 0 .375.217.715.53.895l2.423 1.405-2.423 1.405c-.313.18-.53.52-.53.895 0 .55.42 1 1 1h1.397c.24 0 .46-.08.64-.23l1.99-1.58c.14-.11.33-.11.47 0l1.99 1.58c.18.15.4.23.64.23h1.397c.58 0 1-.45 1-1 0-.375-.217-.715-.53-.895l-2.423-1.405 2.423-1.405z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</footer>
+</main>
+</div>
+</div>
+</body>
+</html>

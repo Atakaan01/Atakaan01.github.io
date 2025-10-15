@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html class="light" lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menü - Ardıçlar Restorant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                colors: {
+                    "primary": "#ec6d13",
+                    "background-light": "#f8f7f6",
+                    "background-dark": "#221810",
+                },
+                fontFamily: {
+                    "display": ["Epilogue", "sans-serif"]
+                },
+                borderRadius: {
+                    "DEFAULT": "0.5rem",
+                    "lg": "1rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+                },
+            },
+        },
+    }
+</script>
+<style>
+    .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f4f2f0] dark:border-b-background-dark/20 px-10 py-3 fixed top-0 left-0 right-0 bg-background-light dark:bg-background-dark z-50">
+<div class="flex items-center gap-4 text-[#181411] dark:text-white">
+<div class="size-6">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Ardıçlar Restorant</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden md:flex items-center gap-9">
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="index.html">Ana Sayfa</a>
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="hakkimizda.html">Hakkımızda</a>
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="iletisim.html">İletişim</a>
+<a class="text-sm font-bold text-primary dark:text-primary" href="menu.html">Menü</a>
+<a class="text-[#181411] dark:text-white text-sm font-medium leading-normal" href="ekip.html">Ekip</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<a href="iletisim.html" class="truncate">Rezervasyon</a>
+</button>
+</div>
+</header>
+<main class="flex-1 mt-[68px]">
+<div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<div class="@container">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4" data-alt="A delicious looking dish of Iskender Kebab" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuC54EZnv2nvLdAFuMjebo3w5ZN8cl2f7voZFdJ9UCn789O-qrB4m89sS3iwiQrCl_15QD1YFpgNksenm9-Q7r2u8vuam7iLXgED0GiFOXAyAowfOJhaaNkmK8NBCcSzjYsxtj2B3AtL_QWugFVQzlexMlh4-6jJGAAIOi94q14a8RLzE0TJl5FQ4773rPTguIW0v09BqA0Uh8l0NeFMUFwClIY6Vb_7EeSIiGSq4oCAMktpKOOYo3PpvfMesD9PUhejHZT-_wZ3wtc-");'>
+<div class="flex flex-col gap-2 text-center">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">Öne Çıkan Lezzetlerimiz</h1>
+<h2 class="text-white text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">Restoranımızın en özel ve lezzetli, taze ve kaliteli malzemelerle hazırlanmış yemeklerini keşfedin.</h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em]">
+<a href="menu.html" class="truncate">Menüyü Görüntüle</a>
+</button>
+</div>
+</div>
+</div>
+<h2 class="text-[#181411] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Şefin Seçimleri</h2>
+<div class="grid grid-cols-1 gap-4">
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-white dark:bg-background-dark/50 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full @xl:w-1/3 aspect-video bg-cover bg-center rounded-xl" data-alt="Iskender Kebab" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuALdpP0smFJVsvwYo3VkwwQh2lGDqo1TMK-wl4gunMHCZpWMjeM_MGirkNl9XmHzJ-AdM6Rs8PScXYbGWwRXg-DNLWNpTUyg0F-Tu9fi5gfi7IydXFUQVxJ4lfANvn0mFvwevjh1yBDWjbEHR26haA6a-bHiD-U6fcQ-fM3OpdkBZ1EEEu0s0cTl-K7zk59DtsjS9lZMu3IQU_N7fRnUG9ioncLSdOimE0nfgI4fG9n27G2PwReSMNUZvbgAhbYwS_i6hqw4LRJCOBp");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-4 @xl:px-4 px-4">
+<p class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">İskender Kebap</p>
+<div class="flex items-end gap-3 justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-[#897261] dark:text-gray-300 text-base font-normal leading-normal">Özel sosumuz ve tereyağı ile hazırlanan, dana etinden İskender Kebap.</p>
+<p class="text-primary text-base font-bold leading-normal">₺250</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-8 px-4 bg-primary text-white text-sm font-medium leading-normal">
+<span class="truncate">Sepete Ekle</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-white dark:bg-background-dark/50 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full @xl:w-1/3 aspect-video bg-cover bg-center rounded-xl" data-alt="Grilled Salmon" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2YwACijyPXM0Q98goIzXyOCDfyJ8UUN8IlYuYeIJ8In7VTsdQbz1IW3_i6T2vvm-wSlGdp6EqiPSvKcb8KMAKg6A87lDbgR_QDFK6mATa2T3ASo8oGopQiKzzMbI508ChTN90yv3nUPyJMw5bGUq6SoufCsjn0yxvHZzhsBTf6-BE91LDeqfl-QEqEspivOyScnzi0gYIMqmF1Z0MHqeRZOzCprJVD8ffXnBO1Y2OJSXHutT4t2U7Lba0R_0TET8ddDQPtHNhglGC");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-4 @xl:px-4 px-4">
+<p class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Somon Izgara</p>
+<div class="flex items-end gap-3 justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-[#897261] dark:text-gray-300 text-base font-normal leading-normal">Taze Norveç somonu, mevsim yeşillikleri ve limon dilimleri ile servis edilir.</p>
+<p class="text-primary text-base font-bold leading-normal">₺320</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-8 px-4 bg-primary text-white text-sm font-medium leading-normal">
+<span class="truncate">Sepete Ekle</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-white dark:bg-background-dark/50 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full @xl:w-1/3 aspect-video bg-cover bg-center rounded-xl" data-alt="Mushroom Sauce Steak" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuArCt_y7vBNcd09r6SNkua1x3ve0FEnEDXGUcHLgY2Sb9YvB3BVXPP9afmcZEfeZrPWBxAOos-SgRRd0FVnnDmQNi1hG5FHMXvKAdLU6T8pm6dbqW8cCAFasX4Ev-2A0oNI_NsLouwlNg5Eylgpb3PBkx7DkKWbMCQvCBUFU8fClMrPgL_9z2PYM2lq4In2-Y8F3AAYCXpNSHA9AdDxnr5C03U6yMS0MGO--VTZYLViIa5DqntE5Ap4IMOiHdo_OMUNILSMKPCdzWZU");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-4 @xl:px-4 px-4">
+<p class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Mantar Soslu Bonfile</p>
+<div class="flex items-end gap-3 justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-[#897261] dark:text-gray-300 text-base font-normal leading-normal">Orta ateşte pişirilmiş bonfile, kremalı mantar sosu ile.</p>
+<p class="text-primary text-base font-bold leading-normal">₺350</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-8 px-4 bg-primary text-white text-sm font-medium leading-normal">
+<span class="truncate">Sepete Ekle</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-white dark:bg-background-dark/50 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full @xl:w-1/3 aspect-video bg-cover bg-center rounded-xl" data-alt="Künefe" style='background-image: url("data:image/jpeg;base64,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");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-4 @xl:px-4 px-4">
+<p class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Künefe</p>
+<div class="flex items-end gap-3 justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-[#897261] dark:text-gray-300 text-base font-normal leading-normal">Sıcak ve şerbetli, Antep fıstığı ile süslenmiş geleneksel künefe.</p>
+<p class="text-primary text-base font-bold leading-normal">₺120</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-8 px-4 bg-primary text-white text-sm font-medium leading-normal">
+<span class="truncate">Sepete Ekle</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-white dark:bg-background-dark/50 hover:shadow-lg transition-shadow duration-300">
+<div class="w-full @xl:w-1/3 aspect-video bg-cover bg-center rounded-xl" data-alt="Lentil Soup" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBn7etU1NQ71gHNKl0CckogSIRTRl5tDSykN_-pzWfQ3Zu5oOwfhvTPNmZYhAE-gbXPb_mpNEaP0MkMVI015mR_MYsXCDtU2SObaZAbVN4c2P-5h_MQOyOccZUUOSYjgHlKWvFBug2GHlq81tnnJs_6O_sDV-n1n47kc1SMdDIg0cACHHMot8Ig3mctPEyvpNa9d2WiLD2vnnn13jNJX6Wod1LyFbbTCVFxbzI_DfBSAm3AaD8aTdSDosvXj2SkpUu23QpY5le49dZq");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-4 @xl:px-4 px-4">
+<p class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Mercimek Çorbası</p>
+<div class="flex items-end gap-3 justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-[#897261] dark:text-gray-300 text-base font-normal leading-normal">Ev yapımı, taze nane ve pul biber ile servis edilen mercimek çorbası.</p>
+<p class="text-primary text-base font-bold leading-normal">₺70</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-8 px-4 bg-primary text-white text-sm font-medium leading-normal">
+<span class="truncate">Sepete Ekle</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-white dark:bg-background-dark/50 border-t border-solid border-[#f4f2f0] dark:border-background-dark/20 px-4 md:px-10 lg:px-40 py-8">
+<div class="max-w-[960px] mx-auto flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4">
+<div class="flex flex-col gap-2">
+<p class="text-[#181411] dark:text-white font-bold">Ardıçlar Restorant</p>
+<p class="text-[#897261] dark:text-gray-300 text-sm">Adres: Güvenpark Mahallesi, 1234. Sokak No: 5, Ankara</p>
+<p class="text-[#897261] dark:text-gray-300 text-sm">Telefon: (0212) 123 45 67</p>
+<p class="text-[#897261] dark:text-gray-300 text-sm">E-posta: info@Ardiclar.com</p>
+</div>
+<div class="flex gap-4">
+<a class="text-[#181411] dark:text-white" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="text-[#181411] dark:text-white" href="#">
+<svg aria-hidden="true" class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.27.058 2.162.248 2.936.556.773.308 1.442.773 2.012 1.342.57.57.994 1.24 1.302 2.012.308.774.5 1.666.558 2.936.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.058 1.27-.248 2.162-.556 2.936-.308.773-.773 1.442-1.342 2.012-.57.57-.994 1.24-1.302 2.012-.308.774-.5 1.666-.558 2.936-.058 1.266-.07 1.646-.07 4.85s.012 3.584.07 4.85c.058 1.27.248 2.162.556 2.936.308.773.773 1.442 1.342 2.012.57.57.994 1.24 1.302 2.012.308.774.5 1.666.558 2.936.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.058 1.27-.248 2.162-.556 2.936-.308.773-.773 1.442-1.342 2.012-.57-.57-.994-1.24-1.302-2.012-.308-.774-.5-1.666-.558-2.936-.058-1.266-.07-1.646-.07-4.85s.012-3.584.07-4.85c.058-1.27.248-2.162.556-2.936.308-.773.773-1.442 1.342-2.012.57-.57 1.24-.994 2.012-1.302.774-.308 1.666-.5 2.936-.558C8.416 2.175 8.796 2.163 12 2.163zm0 1.8a9.6 9.6 0 00-4.823.068c-1.18.054-1.892.232-2.433.444-.61.238-1.09.56-1.572 1.042-.482.482-.804.962-1.042 1.572-.212.541-.39 1.253-.444 2.433C2.013 8.417 2.001 8.797 2.001 12s.012 3.583.068 4.823c.054 1.18.232 1.892.444 2.433.238.61.56 1.09 1.042 1.572.482.482.962.804 1.572 1.042.541.212 1.253.39 2.433.444C8.417 21.987 8.797 22 12 22s3.583-.013 4.823-.068c1.18-.054 1.892-.232 2.433-.444.61-.238 1.09-.56 1.572-1.042.482-.482.804-.962 1.042-1.572.212-.541.39-1.253.444-2.433C21.987 15.583 22 15.203 22 12s-.013-3.583-.068-4.823c-.054-1.18-.232-1.892-.444-2.433-.238-.61-.56-1.09-1.042-1.572-.482-.482-.962-.804-1.572-1.042-.541-.212-1.253-.39-2.433-.444C15.583 2.013 15.203 2 12 2zm0 4.865A5.135 5.135 0 1012 17.135 5.135 5.135 0 0012 6.865zm0 8.47a3.335 3.335 0 110-6.67 3.335 3.335 0 010 6.67zM17.603 5.42a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"></path></svg>
+</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
